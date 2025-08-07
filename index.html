@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + TS</title>
+  </head>
+  <body>
+    <div id="menu" class="menu">
+      <h1>Whack-a-Mole</h1>
+      <input type="text" id="playerName" placeholder="Enter your name" />
+      <div class="image-selector">
+        <label for="moleImage">Select Mole Image:</label>
+        <select id="moleImage">
+          <option value="mole1.png">Mole 1</option>
+        </select>
+      </div>
+      <button id="startButton">Start Game</button>
+    </div>
+    <div id="game" class="game hidden">
+      <h2 id="score">Score: 0</h2>
+      <h3 id="player">Player:</h3>
+      <h3 id="timer">Time: 30s</h3>
+      <div id="grid" class="grid">
+        <!-- 9 holes will be generated dynamically -->
+      </div>
+      <p>Press ESC to return to menu</p>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

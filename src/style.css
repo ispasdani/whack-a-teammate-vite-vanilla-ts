@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0;
+}
+
+.menu {
+  text-align: center;
+}
+
+.menu h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.menu input {
+  padding: 10px;
+  font-size: 1.2em;
+  margin-bottom: 20px;
+  width: 200px;
+}
+
+.menu .image-selector {
+  margin-bottom: 20px;
+}
+
+.menu .image-selector label {
+  font-size: 1.2em;
+  margin-right: 10px;
+}
+
+.menu .image-selector select {
+  padding: 5px;
+  font-size: 1.1em;
+}
+
+.menu button {
+  padding: 10px 20px;
+  font-size: 1.2em;
+  cursor: pointer;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.menu button:hover {
+  background-color: #45a049;
+}
+
+.game {
+  text-align: center;
+}
+
+.game.hidden {
+  display: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.hole {
+  width: 100px;
+  height: 100px;
+  background-color: #333;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+}
+
+.mole {
+  width: 80px;
+  height: 80px;
+  background-color: #8b4513;
+  border-radius: 50%;
+  position: absolute;
+  bottom: -80px;
+  left: 10px;
+  cursor: pointer;
+  transition: bottom 0.3s ease;
+  background-size: cover;
+  background-position: center;
+}
+
+.mole.active {
+  bottom: 10px;
+}
+
+#timer {
+  font-size: 1.5em;
+  margin: 10px 0;
+  color: #d32f2f;
+}
